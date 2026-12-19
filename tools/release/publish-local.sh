@@ -24,7 +24,9 @@ case "${1:-}" in
       if [ "$(npm view "$name@$version" version 2>/dev/null)" = "$version" ]; then
         echo "= $name@$version already published"
       else
-        npm publish -w "$dir" --access public
+        # browser, react and svelte have stray 1.0.x versions from April 2026;
+        # 0.x is the real line, so name the tag or npm refuses.
+        npm publish -w "$dir" --access public --tag latest
         echo "+ $name@$version"
       fi
     done
