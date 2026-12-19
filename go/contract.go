@@ -47,7 +47,7 @@ const (
 )
 
 // DefaultBaseURL is the production WatchUp API.
-const DefaultBaseURL = "https://api.watchup.site"
+const DefaultBaseURL = "https://api.watchup.dev"
 
 var kinds = [3]string{"errors", "traces", "events"}
 

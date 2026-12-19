@@ -43,7 +43,7 @@ MAX_ARRAY = 200
 
 REDACTED = "[REDACTED]"
 INGEST_PATH = "/api/v1/ingest/batch"
-DEFAULT_BASE_URL = "https://api.watchup.site"
+DEFAULT_BASE_URL = "https://api.watchup.dev"
 
 KINDS: Tuple[str, str, str] = ("errors", "traces", "events")
 

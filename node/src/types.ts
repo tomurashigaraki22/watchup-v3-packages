@@ -48,7 +48,7 @@ export interface WatchupOptions {
 
   /**
    * Watchup ingest base URL.
-   * Defaults to `https://api.watchup.site`.
+   * Defaults to `https://api.watchup.dev`.
    * Override for self-hosted deployments.
    */
   baseUrl?: string;

@@ -1,7 +1,7 @@
 {
   "name": "@watchupltd/browser",
-  "version": "0.3.0",
-  "description": "Official Watchup SDK for browsers \u00e2\u20ac\u201d analytics, errors, and performance",
+  "version": "0.3.1",
+  "description": "Official Watchup SDK for browsers â€” analytics, errors, and performance",
   "license": "MIT",
   "author": "Watchup Ltd",
   "main": "./dist/index.js",
@@ -35,5 +35,5 @@
     "url": "git+https://github.com/tomurashigaraki22/watchup-v3-packages.git",
     "directory": "browser"
   },
-  "homepage": "https://watchup.site/docs/sdks/browser"
+  "homepage": "https://watchup.dev/docs/sdks/browser"
 }

@@ -1,5 +1,10 @@
 # Changelog — watchup (Python)
 
+## 2.1.1
+
+### Changed
+- WatchUp moved to watchup.dev: the default API address is now `https://api.watchup.dev` and docs links point at watchup.dev. Set the base URL option to keep a custom endpoint.
+
 ## 2.1.0
 
 ### Added

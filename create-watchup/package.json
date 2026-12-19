@@ -1,10 +1,10 @@
 {
   "name": "create-watchup",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Set up WatchUp SDKs in Next.js, React, React Native, SvelteKit, Node.js, and Express projects",
   "license": "MIT",
   "author": "Watchup Ltd",
-  "homepage": "https://watchup.site",
+  "homepage": "https://watchup.dev",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/tomurashigaraki22/watchup-v3-packages.git",

@@ -53,7 +53,7 @@ function App() {
 
 ## Links
 
-- [React SDK docs](https://watchup.site/docs/sdks/react) · [Changelog](./CHANGELOG.md)
+- [React SDK docs](https://watchup.dev/docs/sdks/react) · [Changelog](./CHANGELOG.md)
 
 ## License
 

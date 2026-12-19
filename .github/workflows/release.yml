@@ -152,7 +152,7 @@ jobs:
           VERSION: v${{ needs.resolve.outputs.version }}
         run: |
           git config user.name "watchup-release"
-          git config user.email "release@watchup.site"
+          git config user.email "release@watchup.dev"
           git subtree split --prefix go -b go-release
           git push "https://x-access-token:${MIRROR_TOKEN}@github.com/tomurashigaraki22/watchup-go-sdk.git" go-release:main
           git push "https://x-access-token:${MIRROR_TOKEN}@github.com/tomurashigaraki22/watchup-go-sdk.git" "go-release:refs/tags/${VERSION}"

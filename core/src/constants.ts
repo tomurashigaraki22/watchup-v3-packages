@@ -38,4 +38,4 @@ export const LIMITS = {
 export const REDACTED = '[REDACTED]';
 
 export const INGEST_PATH = '/api/v1/ingest/batch';
-export const DEFAULT_BASE_URL = 'https://api.watchup.site';
+export const DEFAULT_BASE_URL = 'https://api.watchup.dev';

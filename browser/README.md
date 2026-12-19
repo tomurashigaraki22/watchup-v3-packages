@@ -42,7 +42,7 @@ if (watchup.isEnabled('new-checkout')) renderNewCheckout();
 | Option | Default | Description |
 | --- | --- | --- |
 | `apiKey` | — | **Required.** Public key (`wup_pub_…`). A `wup_live_` key triggers a console warning and is never put in request bodies. |
-| `baseUrl` | `https://api.watchup.site` | Self-hosted API URL. |
+| `baseUrl` | `https://api.watchup.dev` | Self-hosted API URL. |
 | `environment` / `release` / `service` | `production` / — / — | Labels on every item. |
 | `flushInterval` | `5000` | Milliseconds between flushes. |
 | `maxBatchSize` / `maxQueueSize` | `100` / `1000` | Items per request / items kept while offline. |
@@ -63,7 +63,7 @@ Before anything is queued, values under keys such as `authorization`, `cookie`, 
 
 ## Links
 
-- [Browser SDK docs](https://watchup.site/docs/sdks/browser) · [Changelog](./CHANGELOG.md) · [Transport contract](../spec/README.md)
+- [Browser SDK docs](https://watchup.dev/docs/sdks/browser) · [Changelog](./CHANGELOG.md) · [Transport contract](../spec/README.md)
 
 ## License
 

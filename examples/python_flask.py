@@ -11,7 +11,7 @@ from watchup import Watchup
 
 watchup = Watchup(
     api_key=os.environ["WATCHUP_API_KEY"],
-    base_url=os.environ.get("WATCHUP_BASE_URL", "https://api.watchup.site"),  # omit in production
+    base_url=os.environ.get("WATCHUP_BASE_URL", "https://api.watchup.dev"),  # omit in production
     environment=os.environ.get("APP_ENV", "production"),
     release=os.environ.get("GIT_SHA"),
     service="orders-api",

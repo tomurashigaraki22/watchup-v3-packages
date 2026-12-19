@@ -13,7 +13,7 @@ import { z } from 'zod';
 import { normalize, scrubString } from '@watchupltd/core';
 import { SDK_NAME, SDK_VERSION } from './version.js';
 
-export const DEFAULT_API_URL = 'https://api.watchup.site';
+export const DEFAULT_API_URL = 'https://api.watchup.dev';
 /** Tool output larger than this is truncated (MCP clients feed it to a model). */
 export const MAX_OUTPUT_CHARS = 60_000;
 export const DEFAULT_LIMIT = 50;

@@ -1,10 +1,10 @@
 {
   "name": "@watchupltd/react-native",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Official WatchUp SDK for React Native and Expo - JS errors, logs, events, and traces",
   "license": "MIT",
   "author": "Watchup Ltd",
-  "homepage": "https://watchup.site/docs/sdks/react-native",
+  "homepage": "https://watchup.dev/docs/sdks/react-native",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/tomurashigaraki22/watchup-v3-packages.git",

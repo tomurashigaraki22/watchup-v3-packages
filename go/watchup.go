@@ -27,13 +27,13 @@ import (
 // SDK identity sent as sdk.name / sdk.version in every envelope.
 const (
 	SDKName    = "watchup-go"
-	SDKVersion = "0.1.0"
+	SDKVersion = "0.1.1"
 )
 
 // Options configures a Client. Only APIKey is required.
 type Options struct {
 	APIKey      string
-	BaseURL     string // default https://api.watchup.site
+	BaseURL     string // default https://api.watchup.dev
 	Environment string // default $WATCHUP_ENVIRONMENT, then "production"
 	Release     string
 	Service     string

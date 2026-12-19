@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "watchup"
-version = "2.1.0"
+version = "2.1.1"
 description = "Official Watchup SDK for Python — error tracking, request tracing, and custom analytics"
 readme = "README.md"
 license = { text = "MIT" }
@@ -49,8 +49,8 @@ celery  = ["celery>=5.2"]
 dev     = ["pytest>=8", "flask>=2.3", "django>=4.2", "starlette>=0.27", "httpx>=0.24", "ruff>=0.6", "mypy>=1.10"]
 
 [project.urls]
-Homepage      = "https://watchup.site"
-Documentation = "https://watchup.site/docs/sdks/python"
+Homepage      = "https://watchup.dev"
+Documentation = "https://watchup.dev/docs/sdks/python"
 Repository    = "https://github.com/tomurashigaraki22/watchup-v3-packages/tree/main/python"
 Issues        = "https://github.com/tomurashigaraki22/watchup-v3-packages/issues"
 Changelog     = "https://github.com/tomurashigaraki22/watchup-v3-packages/blob/main/python/CHANGELOG.md"

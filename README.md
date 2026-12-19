@@ -1,6 +1,6 @@
 # watchup-v3-packages
 
-Official SDK monorepo for [Watchup](https://watchup.site) — application monitoring, error capture, request tracing, custom events, logs and feature flags.
+Official SDK monorepo for [Watchup](https://watchup.dev) — application monitoring, error capture, request tracing, custom events, logs and feature flags.
 
 Every SDK implements one transport contract ([`spec/`](./spec)): byte-aware chunks under 192 KiB, redaction before anything is queued, idempotency keys and retries. A shared test-vector file and a cross-language contract run keep them identical.
 

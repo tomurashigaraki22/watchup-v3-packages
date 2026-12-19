@@ -13,7 +13,7 @@ migration note to [`../docs/COMPATIBILITY.md`](../docs/COMPATIBILITY.md).
 ## 1. Endpoint and headers
 
 `POST {baseUrl}/api/v1/ingest/batch` (default base URL
-`https://api.watchup.site`).
+`https://api.watchup.dev`).
 
 | Header | Value | Notes |
 | --- | --- | --- |

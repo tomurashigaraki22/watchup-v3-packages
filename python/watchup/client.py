@@ -51,7 +51,7 @@ class Watchup:
     api_key : str
         Your project API key (``wup_live_…``).
     base_url : str
-        Override for self-hosted deployments. Default: ``https://api.watchup.site``.
+        Override for self-hosted deployments. Default: ``https://api.watchup.dev``.
     environment : str
         Runtime label. Default: ``WATCHUP_ENV`` / ``WATCHUP_ENVIRONMENT`` env var, or ``"production"``.
     release : str, optional

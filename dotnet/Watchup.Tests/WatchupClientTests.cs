@@ -9,7 +9,7 @@ public class WatchupOptionsTests
 {
     [Fact]
     public void DefaultBaseUrl_IsWatchupSite()
-        => Assert.Equal("https://api.watchup.site", new WatchupOptions().BaseUrl);
+        => Assert.Equal("https://api.watchup.dev", new WatchupOptions().BaseUrl);
 
     [Fact]
     public void DefaultFlushInterval_Is5Seconds()

@@ -1,10 +1,10 @@
 {
   "name": "@watchupltd/node",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Official Watchup SDK for Node.js and Express",
   "license": "MIT",
   "author": "Watchup Ltd",
-  "homepage": "https://watchup.site/docs/sdks/node",
+  "homepage": "https://watchup.dev/docs/sdks/node",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/tomurashigaraki22/watchup-v3-packages.git",

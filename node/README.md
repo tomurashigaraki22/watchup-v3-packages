@@ -74,7 +74,7 @@ On **Express 4**, wrap async handlers so rejections reach the error middleware: 
 | Option | Default | Description |
 | --- | --- | --- |
 | `apiKey` | — | **Required.** Secret project key (`wup_live_…`). |
-| `baseUrl` | `https://api.watchup.site` | Self-hosted API URL. |
+| `baseUrl` | `https://api.watchup.dev` | Self-hosted API URL. |
 | `environment` | `process.env.NODE_ENV` | Label on every item. |
 | `release` | — | Git SHA or version for deploy correlation. |
 | `service` | — | Service name on every item. |
@@ -121,7 +121,7 @@ The full contract is in [`spec/README.md`](../spec/README.md).
 
 ## Links
 
-- [Node.js SDK docs](https://watchup.site/docs/sdks/node)
+- [Node.js SDK docs](https://watchup.dev/docs/sdks/node)
 - [Changelog](./CHANGELOG.md)
 
 ## License

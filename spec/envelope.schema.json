@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://watchup.site/schemas/ingest-envelope.v1.json",
+  "$id": "https://watchup.dev/schemas/ingest-envelope.v1.json",
   "title": "WatchUp ingest batch envelope",
   "description": "Body of POST /api/v1/ingest/batch as sent by WatchUp SDKs (contract v1).",
   "type": "object",

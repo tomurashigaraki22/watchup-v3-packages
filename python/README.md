@@ -1,6 +1,6 @@
 # watchup
 
-Official Python SDK for [Watchup](https://watchup.site): error tracking, request tracing, custom events, structured logs, database spans and feature flags.
+Official Python SDK for [Watchup](https://watchup.dev): error tracking, request tracing, custom events, structured logs, database spans and feature flags.
 
 Works with **Flask**, **Django**, **FastAPI/Starlette** (ASGI), any **WSGI** app, **Celery** and the standard `logging` module. No required dependencies — standard library only. Python **3.9–3.13**. Typed (`py.typed`).
 
@@ -27,7 +27,7 @@ from watchup import Watchup
 
 watchup = Watchup(
     api_key=os.environ["WATCHUP_API_KEY"],
-    base_url=os.environ.get("WATCHUP_BASE_URL", "https://api.watchup.site"),  # omit in production
+    base_url=os.environ.get("WATCHUP_BASE_URL", "https://api.watchup.dev"),  # omit in production
     environment=os.environ.get("APP_ENV", "production"),
     release=os.environ.get("GIT_SHA"),
     service="orders-api",
@@ -135,7 +135,7 @@ with watchup.request_context(route="job.send_email"):
 | Parameter | Default | Description |
 | --- | --- | --- |
 | `api_key` | *(required)* | Secret project key (`wup_live_…`). |
-| `base_url` | `https://api.watchup.site` | Self-hosted API URL. |
+| `base_url` | `https://api.watchup.dev` | Self-hosted API URL. |
 | `environment` | `WATCHUP_ENV` / `WATCHUP_ENVIRONMENT`, then `"production"` | Label on every item. |
 | `release` / `service` | `None` | Deploy and service labels. |
 | `flush_interval` | `5.0` | Seconds between background flushes. |
@@ -158,7 +158,7 @@ with watchup.request_context(route="job.send_email"):
 
 ## Links
 
-- [Python SDK docs](https://watchup.site/docs/sdks/python) · [Changelog](./CHANGELOG.md) · [Transport contract](../spec/README.md)
+- [Python SDK docs](https://watchup.dev/docs/sdks/python) · [Changelog](./CHANGELOG.md) · [Transport contract](../spec/README.md)
 
 ## License
 

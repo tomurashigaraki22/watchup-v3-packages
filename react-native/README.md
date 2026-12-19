@@ -65,7 +65,7 @@ useWatchup().captureError(error, { component: 'Cart' });
 
 ## Links
 
-- [React Native SDK docs](https://watchup.site/docs/sdks/react-native) · [Changelog](./CHANGELOG.md) · [Expo fixture](../fixtures/expo-app)
+- [React Native SDK docs](https://watchup.dev/docs/sdks/react-native) · [Changelog](./CHANGELOG.md) · [Expo fixture](../fixtures/expo-app)
 
 ## License
 

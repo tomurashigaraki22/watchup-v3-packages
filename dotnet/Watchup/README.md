@@ -1,6 +1,6 @@
 # Watchup .NET SDK
 
-Official .NET SDK for [Watchup](https://watchup.site): request tracing, error capture, custom events and database spans for ASP.NET Core and any .NET application.
+Official .NET SDK for [Watchup](https://watchup.dev): request tracing, error capture, custom events and database spans for ASP.NET Core and any .NET application.
 
 - **ASP.NET Core middleware and DI:** .NET 8, 9 and 10 (shared framework).
 - **Core client:** also `netstandard2.1`.
@@ -82,7 +82,7 @@ await watchup.FlushAsync();
 | Option | Default | Description |
 | --- | --- | --- |
 | `ApiKey` | — | **Required.** Secret project key (`wup_live_…`). |
-| `BaseUrl` | `https://api.watchup.site` | Self-hosted API URL. |
+| `BaseUrl` | `https://api.watchup.dev` | Self-hosted API URL. |
 | `Environment` | `ASPNETCORE_ENVIRONMENT`, then `production` | Label on every item. |
 | `Release` / `Service` | — | Deploy and service labels. |
 | `FlushInterval` | 5 s | Background flush interval. |

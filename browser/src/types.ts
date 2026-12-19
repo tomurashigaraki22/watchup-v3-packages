@@ -46,7 +46,7 @@ export interface WatchupOptions {
    */
   apiKey: string;
 
-  /** Defaults to `https://api.watchup.site`. Override for self-hosted. */
+  /** Defaults to `https://api.watchup.dev`. Override for self-hosted. */
   baseUrl?: string;
 
   /** Flush interval in ms. Default: `5000`. */

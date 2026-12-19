@@ -72,7 +72,7 @@ Without `WATCHUP_API_KEY` the server SDK is a no-op (with one warning); without 
 
 ## Links
 
-- [Next.js SDK docs](https://watchup.site/docs/sdks/nextjs) · [Changelog](./CHANGELOG.md) · [Fixture app](../fixtures/next-app)
+- [Next.js SDK docs](https://watchup.dev/docs/sdks/nextjs) · [Changelog](./CHANGELOG.md) · [Fixture app](../fixtures/next-app)
 
 ## License
 

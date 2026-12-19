@@ -1,7 +1,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // WatchUp mock ingest server (plan Phase B.3)
 //
-// A zero-dependency stand-in for api.watchup.site that enforces the SDK
+// A zero-dependency stand-in for api.watchup.dev that enforces the SDK
 // contract in spec/README.md and records violations instead of hiding them:
 //   - 256 KiB body limit (413) and the SDK's own 192 KiB chunk target
 //   - 100-item count guard

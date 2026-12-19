@@ -49,7 +49,7 @@ env = { WATCHUP_TOKEN = "watchup_pat_xxx", WATCHUP_READ_ONLY = "true" }
 | `WATCHUP_PROJECT_API_KEY` | — | Project API key fallback. Always read-only. |
 | `WATCHUP_DEFAULT_PROJECT_ID` | — | Used when a tool call omits `project_id`. |
 | `WATCHUP_READ_ONLY` | `true` | Set to `false` (with `WATCHUP_TOKEN`) to enable write tools. |
-| `WATCHUP_API_URL` | `https://api.watchup.site` | Self-hosted API URL. |
+| `WATCHUP_API_URL` | `https://api.watchup.dev` | Self-hosted API URL. |
 | `WATCHUP_TIMEOUT_MS` | `15000` | Per-request timeout. |
 | `WATCHUP_MCP_LOG` | `warn` | stderr diagnostics: `debug`, `info`, `warn` or `off`. JSON lines; never includes tokens or tool arguments. |
 

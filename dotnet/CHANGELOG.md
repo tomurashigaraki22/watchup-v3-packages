@@ -1,5 +1,10 @@
 # Changelog — Watchup (.NET)
 
+## 1.1.2
+
+### Changed
+- WatchUp moved to watchup.dev: the default API address is now `https://api.watchup.dev` and docs links point at watchup.dev. Set the base URL option to keep a custom endpoint.
+
 ## 1.1.1
 
 - Release the current contract-aligned .NET SDK implementation, including the

@@ -18,8 +18,8 @@ function readJson(cwd, file) {
  * CLI fails fast instead of installing an npm package that does not apply.
  */
 const UNSUPPORTED = [
-  { name: "Python", test: (cwd) => ["pyproject.toml", "requirements.txt", "setup.py", "Pipfile"].some((f) => exists(cwd, f)), hint: "pip install watchup — see https://watchup.site/docs/sdks/python" },
-  { name: "Go", test: (cwd) => exists(cwd, "go.mod"), hint: "go get github.com/tomurashigaraki22/watchup-go-sdk — see https://watchup.site/docs/sdks/go" },
+  { name: "Python", test: (cwd) => ["pyproject.toml", "requirements.txt", "setup.py", "Pipfile"].some((f) => exists(cwd, f)), hint: "pip install watchup — see https://watchup.dev/docs/sdks/python" },
+  { name: "Go", test: (cwd) => exists(cwd, "go.mod"), hint: "go get github.com/tomurashigaraki22/watchup-go-sdk — see https://watchup.dev/docs/sdks/go" },
   {
     name: ".NET",
     test: (cwd) => {
@@ -29,7 +29,7 @@ const UNSUPPORTED = [
         return false;
       }
     },
-    hint: "dotnet add package Watchup — see https://watchup.site/docs/sdks/dotnet",
+    hint: "dotnet add package Watchup — see https://watchup.dev/docs/sdks/dotnet",
   },
 ];
 
@@ -65,7 +65,7 @@ function detectUnsupported(cwd) {
     if (deps.next || deps["@sveltejs/kit"] || deps["react-native"] || deps.expo) return null;
     const dep = Object.keys(UNSUPPORTED_JS).find((name) => deps[name]);
     return dep
-      ? { name: UNSUPPORTED_JS[dep], hint: "use @watchupltd/browser directly — see https://watchup.site/docs/sdks/browser" }
+      ? { name: UNSUPPORTED_JS[dep], hint: "use @watchupltd/browser directly — see https://watchup.dev/docs/sdks/browser" }
       : null;
   }
   const match = UNSUPPORTED.find((entry) => entry.test(cwd));

@@ -65,7 +65,7 @@ export const handleError = watchupHandleClientError();
 
 ## Links
 
-- [Svelte SDK docs](https://watchup.site/docs/sdks/svelte) · [Changelog](./CHANGELOG.md) · [Fixture app](../fixtures/sveltekit)
+- [Svelte SDK docs](https://watchup.dev/docs/sdks/svelte) · [Changelog](./CHANGELOG.md) · [Fixture app](../fixtures/sveltekit)
 
 ## License
 

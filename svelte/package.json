@@ -1,7 +1,7 @@
 {
   "name": "@watchupltd/svelte",
-  "version": "0.3.0",
-  "description": "Official Watchup SDK for Svelte / SvelteKit \u2014 provider, context, and actions",
+  "version": "0.3.1",
+  "description": "Official Watchup SDK for Svelte / SvelteKit — provider, context, and actions",
   "license": "MIT",
   "author": "Watchup Ltd",
   "main": "./dist/index.js",
@@ -58,5 +58,5 @@
     "url": "git+https://github.com/tomurashigaraki22/watchup-v3-packages.git",
     "directory": "svelte"
   },
-  "homepage": "https://watchup.site/docs/sdks/svelte"
+  "homepage": "https://watchup.dev/docs/sdks/svelte"
 }

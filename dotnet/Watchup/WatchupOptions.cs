@@ -13,8 +13,8 @@ public sealed class WatchupOptions
     /// <summary>Project API key (<c>wup_live_…</c>) from Project Settings → API Keys.</summary>
     public string ApiKey { get; set; } = string.Empty;
 
-    /// <summary>Ingest base URL. Default <c>https://api.watchup.site</c>.</summary>
-    public string BaseUrl { get; set; } = "https://api.watchup.site";
+    /// <summary>Ingest base URL. Default <c>https://api.watchup.dev</c>.</summary>
+    public string BaseUrl { get; set; } = "https://api.watchup.dev";
 
     /// <summary>How often the background loop flushes. Default 5 seconds.</summary>
     public TimeSpan FlushInterval { get; set; } = TimeSpan.FromSeconds(5);
