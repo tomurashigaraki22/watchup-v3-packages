@@ -27,7 +27,7 @@ import (
 // SDK identity sent as sdk.name / sdk.version in every envelope.
 const (
 	SDKName    = "watchup-go"
-	SDKVersion = "0.1.1"
+	SDKVersion = "1.1.0"
 )
 
 // Options configures a Client. Only APIKey is required.

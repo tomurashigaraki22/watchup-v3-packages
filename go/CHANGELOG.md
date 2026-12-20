@@ -1,5 +1,9 @@
 # Changelog — watchup-go-sdk
 
+## 1.1.0
+
+Versioned above the June 2026 `v1.0.0` tag so `go get` without a version installs this SDK, not the older one. Same code as 0.1.1.
+
 ## 0.1.1
 
 ### Changed
